@@ -1,0 +1,1 @@
+The original guide to authoring patterns in the JavaScript implementation of StoryAssemler can be found [here](https://github.com/LudoNarrative/StoryAssembler/wiki).
