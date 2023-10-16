@@ -1,3 +1,9 @@
 Styles go here
 
-TODO
+
+
+# Choice Labels
+
+Second person, implied subject.
+Imperative voice. 
+Verb first
