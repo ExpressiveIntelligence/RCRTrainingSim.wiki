@@ -1,3 +1,3 @@
-~Styles go here~
+Styles go here
 
 TODO
