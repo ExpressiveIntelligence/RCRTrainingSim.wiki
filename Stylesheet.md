@@ -4,9 +4,9 @@ Styles go here
 
 # Choice Labels
 
-Second person, implied subject.
+TODO Second person, implied subject.
 
-Imperative voice. 
+TODO Imperative voice. 
 
-Verb first
+TODO Verb first
 
