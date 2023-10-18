@@ -1,1 +1,1 @@
-Welcome to the RCRTrainingSim wiki!
+Welcome to the wiki for Academical 2!
