@@ -1,3 +1,7 @@
-characters go here
+# Ned
 
-TODO
+### Character History
+
+### Mannerisms 
+
+# Brad
