@@ -1,7 +1,19 @@
 # Ned
 
-### Character History
+## Character History
 
-### Mannerisms 
+## Personality
+
+### Speech Patterns
+
+## Appearance
 
 # Brad
+
+## Character History
+
+## Personality
+
+### Speech Patterns
+
+## Appearance
