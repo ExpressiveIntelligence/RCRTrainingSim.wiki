@@ -6,9 +6,11 @@ This is where we will add our writing style guidelines. This includes tone and s
 
 # Choice Labels
 
-TODO Second person, implied subject.
+* **Second person, implied subject.**
 
-TODO Imperative voice. 
+* **Imperative voice. **
 
-TODO Verb first
+* **Verb first**.
+
+* **One line.** Don't use new lines. Keep it to a single line (multiple sentences are not recommended, but won't break anything). 
 
