@@ -3,7 +3,7 @@
 ## Character History
 Ned Prescott is a professor at a university. He supervises several students, notably Brad Chipendal. He is a clinical psychologist who researches early moral development in adolescents.   
 
-He is collaborating with his colleague Katherine Armsfield at Desert University to conduct interviews to gather survey data about the early development of children's moral beliefs.
+He is collaborating with his colleague Katherine Armsfield at Desert University to conduct interviews to gather survey data about the early development of adolescents' moral beliefs.
 
 ## Personality
 Having to deal with the bureaucracy of higher education, Ned often feels tired out by matters that he cannot control. However, he is determined to get things done in a timely manner. He looks out for Brad despite the latter's procrastinatory habits.
