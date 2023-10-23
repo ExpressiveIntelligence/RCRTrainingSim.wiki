@@ -8,7 +8,7 @@ This is where we will add our writing style guidelines. This includes tone and s
 
 * **Second person, implied subject.**
 
-* **Imperative voice. **
+* **Imperative voice.**
 
 * **Verb first**.
 
