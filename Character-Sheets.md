@@ -1,7 +1,7 @@
 # Ned
 
 ## Character History
-Ned Prescott is a professor at a university. He supervises several students, notably Brad Chipendal. He is a clinical psychologist who researches early moral development in children.   
+Ned Prescott is a professor at a university. He supervises several students, notably Brad Chipendal. He is a clinical psychologist who researches early moral development in adolescents.   
 
 He is collaborating with his colleague Katherine Armsfield at Desert University to conduct interviews to gather survey data about the early development of children's moral beliefs.
 
@@ -17,7 +17,7 @@ Ned is a tall, thin, middle-aged white man. He has thinning short brown hair and
 # Bradley (Brad) Chipendal
 
 ## Character History
-Brad Chillingsworth is a graduate student who is being advised by Ned Prescott. He is tasked with conducting interviews for Ned in order to gain experience, but is encountering delays from the IRB. 
+Brad Chipendal is a graduate student who is being advised by Ned Prescott. His current project is researching moral development in adolescents. He is tasked with conducting interviews for Ned in order to gain experience, but is encountering delays from the IRB. 
 
 ## Personality
 Although quick to crack a joke, Brad mostly keeps to himself until he has something to say. He is rather laid-back to a fault, as he is a chronic procrastinator and puts off doing his tasks. However, he is eager and passionate about his own research project. This can lead to him making rash decisions so that he can finish his assigned task by Ned in a timely manner. He is aware of IRB protocols, but he sees them as red tape that is getting in the way of his research.  Brad is also incredibly talented with the hacky-sack.
