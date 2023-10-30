@@ -1,6 +1,3 @@
-
-[Character Sheets](todo)
-
 # Episode 1
 
 Brad has messed up. He conducted surveys with the parents of the children they will be studying for their moral development study. 
