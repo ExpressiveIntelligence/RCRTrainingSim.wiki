@@ -4,6 +4,8 @@ This is where we will add our writing style guidelines. This includes tone and s
 
 * **Show not tell.** Keep away from "Brad thinks..." or "Speaker thinks" more generally, especially when it is indicated by the choice label. Sometimes, you may need to violate this to lead to reader understanding.
 
+* ** Present Tense **
+
 # Choice Labels
 
 * **Second person, implied subject.**
