@@ -11,6 +11,8 @@ Having to deal with the bureaucracy of higher education, Ned often feels tired o
 ### Speech Patterns
 As an experienced academic, Ned is calm and articulate. While he can get frustrated by workplace matters, Ned looks out for the good of his students and colleagues. He tends to be matter-of-fact and direct.
 
+He uses lots of excuses (to himself as well)
+
 He seems to call the IRB something like 'erb' or 'herb' leading to much confusion...
 
 ## Appearance
