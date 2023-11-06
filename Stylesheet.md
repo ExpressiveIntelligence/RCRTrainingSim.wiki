@@ -14,6 +14,8 @@ This is where we will add our writing style guidelines. This includes tone and s
 
 * **Second person, implied subject.**
 
+* **Avoid flipflopping** between character information dumps within a fragment.
+
 * **Imperative voice.**
 
 * **Verb first**.
