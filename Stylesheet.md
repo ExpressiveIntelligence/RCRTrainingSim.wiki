@@ -8,6 +8,8 @@ This is where we will add our writing style guidelines. This includes tone and s
 
 * **Present Tense**
 
+**Ending on a question:** Try to avoid this, but not always possible. Players will expect the choices to be answers to the question. 
+
 # Choice Labels
 
 * **Second person, implied subject.**
