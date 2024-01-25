@@ -55,6 +55,12 @@ Sometimes, you might need to add duplicate storylets presenting the same piece o
 
 Adding these alternative storylets allows you to create a world that feels more alive and reactive to player choice.
 
+## Other things to remember
+
+### 1. Keep interaction loops tight
+
+Over multiple interactions with an NPC, the dialogue should reflect a changing relationship dynamic. This could be as simple as adding alternative dialogue lines to existing conversation threads that show a character reacting differently to the player. For instance, a character that is not as friendly with the player might give short responses without much engagement. However, as their relationship grows, those terse responses should be replaced with longer, more friendly replies. Ideally, players should be in a form of interaction loop with characters, where they regularly interact. This allows us to show the player a dynamic story world without them playing the story multiple times.
+
 ## Putting it together in StoryAssembler
 
 TBD.
